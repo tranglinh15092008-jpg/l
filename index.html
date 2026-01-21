@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu lớp 12A1</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #3f51b5;
+            --secondary: #ff4081;
+            --bg: #f4f6fb;
+            --dark: #2c3e50;
+            --light: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f4f6fb, #e0e7ff);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 26px;
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            margin-left: 25px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: #ff4081;
+            left: 0;
+            bottom: -6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* ===== TIÊU ĐỀ ===== */
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 3em;
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary);
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--secondary);
+            margin: 15px 0 30px;
+        }
+
+        /* ===== BOX ===== */
+        .box {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .box img {
+            width: 80%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* ===== NÚT ===== */
+        .navigation {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 0 15px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-blue {
+            background: linear-gradient(45deg, #3f51b5, #64b5f6);
+        }
+
+        .btn-pink {
+            background: linear-gradient(45deg, #ff4081, #ff8a80);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #3f51b5);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 60px;
+        }
+
+        footer h2 {
+            color: #ff80ab;
+            margin-bottom: 25px;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        footer a {
+            color: #ffd1e8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .copyright {
+            margin-top: 25px;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">12A1</div>
+        <nav>
+            <a href="#">Giới thiệu lớp</a>
+            <a href="Trang thành viên lớp 1.html">Thành viên</a>
+            <a href="Trang hoạt động lớp 1.html">Hoạt động</a>
+            <a href="#lienhe">Liên hệ</a>
+        </nav>
+    </header>
+
+    <!-- NỘI DUNG -->
+    <h1>GIỚI THIỆU LỚP 12A1</h1>
+    <h2>ĐOÀN KẾT - TỰ TIN - TỎA SÁNG</h2>
+
+    <div class="box">
+        <img src="ảnh lớp.jpg" alt="Ảnh lớp 12A1">
+        <p>
+            Lớp 12A1 là một tập thể đoàn kết, năng động và luôn nỗ lực trong học tập
+            cũng như các hoạt động phong trào. Chúng tôi luôn tin rằng:
+            <b>“Đoàn kết là sức mạnh – Tự tin để tỏa sáng.”</b>
+        </p>
+    </div>
+
+    <div class="navigation">
+        <a href="Trang hoạt động lớp 1.html" class="btn btn-blue">Trang hoạt động</a>
+        <a href="Trang thành viên lớp 1.html" class="btn btn-pink">Trang thành viên</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="lienhe">
+        <h2>📌 Thông tin liên hệ</h2>
+
+        <p>📧 Email:
+            <a href="mailto:tranglinh15092008@gmail.com">
+                tranglinh15092008@gmail.com
+            </a>
+        </p>
+
+        <p>📘 Facebook:
+            <a href="https://www.facebook.com/share/1CmB1QgNnP/?mibextid=wwXIfr" target="_blank">
+                Pé Linh
+            </a>
+        </p>
+
+        <p>📸 Tik Tok:
+            <a href="https://www.tiktok.com/@user4k5jo5j89q?_r=1&_t=ZS-92Fv4Y6YJPh" target="_blank">
+                @pelinh_12a1
+            </a>
+        </p>
+
+        <p class="copyright">
+            © 2025 Lớp 12A1 | Đoàn Kết - Tự Tin - Tỏa Sáng 💙
+        </p>
+    </footer>
+
+</body>
+</html>
